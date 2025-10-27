@@ -1,2 +1,0 @@
-# moda-senior
-Trabalho academico
